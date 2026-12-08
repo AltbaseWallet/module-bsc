@@ -4,7 +4,7 @@
   "id": "bsc",
   "name": "BNB Smart Chain",
   "ticker": "BNB",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "kind": "account",
   "networkId": "bsc-mainnet",
   "decimals": 18,
